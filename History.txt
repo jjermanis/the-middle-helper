@@ -238,3 +238,8 @@ Deleted the two separate DBs files that were previously used. It's been
 a month - no need for them.
 
 
+Version 02.04	30 minutes dev	0 minutes CPU	0 minutes test		8 hours
+
+Played 7 games within the past three weeks. All gaps are below 2.2k
+
+
