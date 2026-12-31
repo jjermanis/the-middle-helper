@@ -243,3 +243,22 @@ Version 02.04	30 minutes dev	0 minutes CPU	0 minutes test		8 hours
 Played 7 games within the past three weeks. All gaps are below 2.2k
 
 
+Version 02.05	15 minutes day	0 minutes CPU	0 minutes test		8 hours 15
+
+Played 3 games.
+I noticed a quirk. There was a large gap between zilch and zip: over
+2,000 words. No way that is accurate. Since they were on the far edge,
+I deleted them both. I don't think I'll need those words, and if I do
+I'll start again. I'm sure one of those words was invalid.
+I looked at more cases. There were slight mathematically errors in
+several places. Much smaller (less than 10), but has me concerned about
+accuracy. Well, not REALLY concerned - this is a side effect that does
+well, and I can't truly know my numbers, any of them. But it makes me
+question how far I'll go.
+Current thought is to get the max distance with 2,000, and that'll be
+that. 
+
+
+
+TODO: a game on 6/15 between cross and drawer as the answer in the wrong place
+
